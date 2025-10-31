@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferremed - Ferretería y Construcción | 35 años de experiencia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mosaic.css">
+    <link rel="stylesheet" href="tienda.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="imagenes/logo2.png" alt="Ferremed Logo" class="logo-img">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#tienda">Tienda</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        
+        <!-- Mosaico de Imágenes -->
+        <div class="hero-mosaic">
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+            <div class="mosaic-item"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">FERREMED</h1>
+                <p class="hero-subtitle">Artículos de Ferretería y Construcción</p>
+                <div class="hero-badge">35 años de experiencia</div>
+                <a href="https://wa.me/56993649795" target="_blank" class="btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    Contáctanos por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tienda -->
+    <section id="tienda" class="tienda">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestra Tienda</h2>
+                <div class="divider"></div>
+                <p style="margin-top: 1rem; color: #666; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Consulta disponibilidad y precios directamente por WhatsApp
+                </p>
+            </div>
+
+            <!-- Filtros de Categoría -->
+            <div class="tienda-filtros" id="filtros-container">
+                <!-- Los filtros se cargan dinámicamente desde JavaScript -->
+            </div>
+
+            <!-- Grid de Productos -->
+            <div class="productos-grid" id="productos-container">
+                <!-- Los productos se cargan dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3>Reparto a Domicilio</h3>
+                    <p>Entregamos materiales y herramientas directamente en tu obra o domicilio, con camiones equipados con tecnología de descarga rápida y segura. ¡Tu proyecto sin esperas ni esfuerzo!</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪵</div>
+                    <h3>Reparto de Madera</h3>
+                    <p>Distribuimos todo tipo de maderas para construcción y carpintería, Descarga precisa y segura. Recibe tus materiales directamente en tu obra o taller, sin demoras.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Ferretería</h3>
+                    <p>Herramientas, tornillería, cerrajería y todo lo necesario para tus proyectos de bricolaje y profesionales.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Materiales de Construcción</h3>
+                    <p>Cemento, arena, gravilla, ladrillos y materiales de primera calidad para construcción.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Pinturas y Accesorios</h3>
+                    <p>Amplia gama de pinturas, barnices, brochas y todo para dar vida a tus espacios.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Electricidad y Plomería</h3>
+                    <p>Cables, interruptores, tuberías, grifería y accesorios eléctricos y sanitarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contáctanos</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Dirección</h3>
+                        <p>Las Torcazas 1992<br>Villa El Conquistador<br>San Pedro de La Paz, Chile</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/56993649795" target="_blank">+56 9 9364 9795</a>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <h3>Horario</h3>
+                        <p>Lunes a Viernes: 9:00 - 19:00<br>Sábado: 9:00 - 14:00</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.6666666666665!2d-73.11880124875402!3d-36.83608639375601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDUwJzA5LjkiUyA3M8KwMDcnMDcuNyJX!5e0!3m2!1ses!2scl!4v1635000000000!5m2!1ses!2scl" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>FERREMED</h3>
+                    <p>35 años de experiencia</p>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2024 Ferremed. Todos los derechos reservados.</p>
+                    <p>Artículos de Ferretería y Construcción</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/56993649795" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <script src="productos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
